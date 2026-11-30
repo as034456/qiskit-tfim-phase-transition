@@ -200,9 +200,6 @@ ZNE reduces the error about **8×** at p₂ = 0.2%, but only about **1.6×** at 
 - Go to larger chains (12–20 qubits) with matrix-product-state simulation in Aer, and do finite-size scaling to estimate the critical point and exponents.
 - Add a longitudinal field or a second-neighbour coupling (non-integrable models), where classical methods get harder.
 
-## Project Repository
-
-https://github.com/YOUR-USERNAME/qiskit-tfim-phase-transition  ← *replace with your repo link*
 
 ## References
 
