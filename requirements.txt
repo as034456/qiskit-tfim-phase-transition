@@ -1,0 +1,8 @@
+# Python 3.10+ (tested with Python 3.12)
+qiskit>=2.0          # tested with 2.6.2
+qiskit-aer>=0.17     # tested with 0.18.4
+numpy
+scipy
+matplotlib
+pylatexenc           # needed to draw circuits with circuit.draw("mpl")
+ipykernel            # lets VS Code / Jupyter run the notebook
